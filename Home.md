@@ -1,2 +1,2 @@
-|Sl.No|Roll.No   |Name            |SRN         |Photo Graph|
-|1.   |244       |Shreyas Sintre  |02FE23BME026|
+|Sl.No|Roll.No|Name|SRN|PhotoGraph|
+|1.|244|ShreyasSintre|02FE23BME026|
