@@ -1,7 +1,9 @@
 # 2.1 Function Tree
-![project](https://github.com/B-DIV-2023-2024-ODD/B11/assets/146053092/62735194-98f0-42a8-ac65-64cdf5402d48)
+![image](https://github.com/B-DIV-2023-2024-ODD/B11/assets/145825914/5e45fb36-f407-47b9-917a-0f6f662d4bad)
+
 ## 2.3 Functional Clustering
-![pro](https://github.com/B-DIV-2023-2024-ODD/B11/assets/146053092/192ad90a-f9f0-4088-a795-909824cdf57b)
+![image](https://github.com/B-DIV-2023-2024-ODD/B11/assets/145825914/d36b443b-dc55-46bb-9abb-abb6d49cef53)
+
 ## 2.4 
 
 
