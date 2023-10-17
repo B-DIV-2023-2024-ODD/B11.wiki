@@ -1,4 +1,4 @@
-|Sl.No|Roll.No|Name|SRN|PhotoGraph|
+|Sl.No|Roll.No|Name|SRN|Photo|
 |-----|-------|----|---|----------| 
 |1.|244|Shreyas sintre|02FE23BME026|
 |2.|240|Sushmita harti|02FE23BCH025|
