@@ -2,14 +2,18 @@
 
 <html>
 <body>
-<!--StartFragment-->
+<! --Start Fragment-->
 
 Objectives | Weightage
 -- | --
-Automatic | 10
+Safety | 10
+Sensing |7
+Automatic | 8
+Security | 9
 Potable | 8
 Rugged | 6
-User friendly | 4
+User friendly | 6
+Cost | 7
 
 <!--EndFragment-->
 </body>
