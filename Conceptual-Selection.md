@@ -39,6 +39,9 @@ Total | 30 | 8 | -- | 4
 <!--EndFragment-->
 </body>
 </html>
+##Plug Chart
+![image](https://github.com/B-DIV-2023-2024-ODD/B11/assets/146052832/148f3326-6077-48bc-a2a1-5c8fa83931fb)
+
 
 
 
