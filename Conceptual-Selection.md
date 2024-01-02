@@ -43,6 +43,11 @@ Total | |25 | 14| -- | 14
 ##Plug Chart
 ![image](https://github.com/B-DIV-2023-2024-ODD/B11/assets/146052832/148f3326-6077-48bc-a2a1-5c8fa83931fb)
 
-
-
-
+##Justification For Score
+|Objectives |weight|
+|-- | -- |
+Portable |5|
+safety |9|
+Use of standard parts|5 |
+Ease of use|8|
+cost|3|
