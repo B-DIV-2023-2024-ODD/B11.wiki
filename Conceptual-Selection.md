@@ -26,15 +26,16 @@ Cost | 7
 <body>
 <!--StartFragment-->
 
-Objectives | Concept-1 | Concept-2 | Concept-3 | Concept-4
--- | -- | -- | -- | --
-Automatic | 0 | 0 | Datum | 0
-Portable | ++ | - | Datum | -
-Rugged | + | ++ | Datum | ++
-User friendly | ++ | + | Datum | -
-+Score | 30 | 16 | Datum | 12
--Score | 0 | 8 | Datum | 8
-Total | 30 | 8 | -- | 4
+Objectives |weight| Concept-1 | Concept-2 | Concept-3 | Concept-4
+-- | -- |-- | -- | -- | --
+Portable |5| ++ | - | Datum | +
+safety |9| + | + | Datum | +
+Use of standard parts|5 | - | + | Datum | -
+Ease of use|8|+|+|Datum|+
+cost|3|+|-|Datum|-
++Score | |30| 22| Datum | 22
+-Score | |-5 | -8 | Datum | -8
+Total | |25 | 14| -- | 14
 
 <!--EndFragment-->
 </body>
